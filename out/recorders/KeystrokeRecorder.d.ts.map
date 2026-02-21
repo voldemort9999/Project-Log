@@ -1,0 +1,1 @@
+{"version":3,"file":"KeystrokeRecorder.d.ts","sourceRoot":"","sources":["../../src/recorders/KeystrokeRecorder.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,cAAc,EAAE,MAAM,2BAA2B,CAAC;AAG3D;;;GAGG;AACH,qBAAa,iBAAiB;IAC1B,OAAO,CAAC,UAAU,CAAkC;IACpD,OAAO,CAAC,OAAO,CAAiB;gBAEpB,OAAO,EAAE,cAAc;IAInC,KAAK,IAAI,IAAI;IA+Bb,IAAI,IAAI,IAAI;IAMZ,OAAO,IAAI,IAAI;CAGlB"}

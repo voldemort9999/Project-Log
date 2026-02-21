@@ -1,0 +1,1 @@
+{"version":3,"file":"FileChangeRecorder.d.ts","sourceRoot":"","sources":["../../src/recorders/FileChangeRecorder.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,cAAc,EAAE,MAAM,2BAA2B,CAAC;AAG3D;;;GAGG;AACH,qBAAa,kBAAkB;IAC3B,OAAO,CAAC,WAAW,CAA2B;IAC9C,OAAO,CAAC,OAAO,CAAiB;gBAEpB,OAAO,EAAE,cAAc;IAInC,KAAK,IAAI,IAAI;IAkHb,IAAI,IAAI,IAAI;IAMZ,OAAO,IAAI,IAAI;CAGlB"}

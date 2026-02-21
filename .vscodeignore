@@ -1,0 +1,10 @@
+.vscode
+.vscode-test
+.gitignore
+tsconfig.json
+src/
+**/*.map
+**/*.ts
+!out/**
+oracleJdk-25/
+find-electron.js

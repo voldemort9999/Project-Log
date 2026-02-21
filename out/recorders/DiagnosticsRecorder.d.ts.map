@@ -1,0 +1,1 @@
+{"version":3,"file":"DiagnosticsRecorder.d.ts","sourceRoot":"","sources":["../../src/recorders/DiagnosticsRecorder.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,cAAc,EAAE,MAAM,2BAA2B,CAAC;AAG3D;;GAEG;AACH,qBAAa,mBAAmB;IAC5B,OAAO,CAAC,UAAU,CAAkC;IACpD,OAAO,CAAC,OAAO,CAAiB;gBAEpB,OAAO,EAAE,cAAc;IAInC,KAAK,IAAI,IAAI;IAoCb,IAAI,IAAI,IAAI;IAMZ,OAAO,IAAI,IAAI;CAGlB"}
